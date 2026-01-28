@@ -43,16 +43,6 @@ pip install mediapipe opencv-python numpy scikit-fuzzy pyttsx3
 
 pip install mediapipe==0.10.9
 
-📁 Structure du projet (exemple)
-AI-Fitness-Coach/
-│
-├── pose_engine.py          # Extraction des landmarks & angles
-├── coach_logic.py          # Logique floue (FuzzyCoach)
-├── exercise_bridge.py      # Gestion du Glute Bridge
-├── main_bridge.py          # Analyse temps réel
-│
-├── requirements.txt
-└── README.md
 
 📄 Fichier requirements.txt (optionnel mais recommandé)
 python==3.10
