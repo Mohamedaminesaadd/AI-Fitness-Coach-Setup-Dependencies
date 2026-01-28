@@ -1,0 +1,6 @@
+python==3.10
+mediapipe==0.10.9
+opencv-python
+numpy
+scikit-fuzzy
+pyttsx3
